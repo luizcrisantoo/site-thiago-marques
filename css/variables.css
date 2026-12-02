@@ -1,0 +1,9 @@
+/* Paleta do Dr. Thiago: azul-marinho do blazer e madeira do consultório */
+:root {
+  --brand: #2f4d73; --brand-strong: #233b5a; --brand-deep: #1a2c44; --gold: #e4c9a0; --accent: #b98b54; --wine: #121f31; --wine-deep: #0c1523;
+  --bg-1: #f8fafc; --bg-2: #eef2f7; --bg-3: #dde5ee; --bg-4: #233b5a; --bg-5: #1f3450; --bg-6: #1a2c44; --bg-7: #122033;
+  --text: #1b2330; --text-muted: #4a5566; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d7e0ec; --line: #e0e6ee;
+  --font-title: 'Marcellus', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
